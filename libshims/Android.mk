@@ -25,7 +25,8 @@ LOCAL_SRC_FILES := \
 
 LOCAL_C_INCLUDES := \
     $(LOCAL_PATH)/include \
-    system/core/libutils
+    system/core/libutils \
+    system/core/libutils/binder
 
 LOCAL_SHARED_LIBRARIES := \
     libcutils \
@@ -67,6 +68,7 @@ LOCAL_SRC_FILES := \
 LOCAL_C_INCLUDES := \
     $(LOCAL_PATH)/include \
     system/core/libutils \
+    system/core/libutils/binder \
     system/core/libgrallocusage/include \
     frameworks/native/libs/vr/libdvr/include
 
